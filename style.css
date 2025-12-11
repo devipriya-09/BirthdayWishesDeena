@@ -1,0 +1,47 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f0f8ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  padding: 15px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 12px;
+  background-color: #ff77a9;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  padding: 20px;
+  background: #fff3cd;
+  border: 2px solid #ffeeba;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.fade-in.show {
+  opacity: 1;
+}
